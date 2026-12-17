@@ -13,6 +13,8 @@ Mechatronics, Robotics & Automation Engineering graduate of Chandigarh Universit
 ![Quadcopter build with FlySky transmitter](assets/quadcopter-build.jpg)
 - **PLC / HMI / SCADA automation** — programmed and commissioned PLC and HMI systems for conveyor and production-line control; 15+ ladder-logic programs across 5+ production-line scenarios; SCADA configuration, control-panel wiring, and automation interfaces.
 - **VoyagerBot** — autonomous smart trolley with vision-based owner tracking, GPS, SMS alerts, Bluetooth anti-theft/control, and a Raspberry Pi dashboard (Python, computer vision, motor control). Team project — my role covered programming, connections, and testing.
+![VoyagerBot smart trolley with Abdulrahman](assets/voyagerbot.jpg)
+![VoyagerBot internal electronics](assets/voyagerbot-internals.jpg)
 - **IoT air-quality monitoring** — sensor system with a local-network dashboard.
 - **Smart navigation stick** — ultrasonic sensing with haptic feedback.
 
