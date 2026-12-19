@@ -30,8 +30,8 @@ C · C++ · Python · MATLAB · ESP32 / ESP32-C3 · Arduino · Raspberry Pi · B
 
 ## Contact
 
-- Portfolio: https://muse.ai/s/cv-profile-nh6xydmxksi25/HhDBlOgeBb7m3kyjyNOO2JWbalMwqS3BXmNJlIw_SeA
-- LinkedIn: https://www.linkedin.com/in/abdulrahman-alshuqri
+- Portfolio: https://abdulrahman-alshuqri.vercel.app
+- - LinkedIn: https://www.linkedin.com/in/abdulrahman-alshuqri
 - Email: aboodq919@gmail.com
 
 Arabic (native) · English (IELTS 5.5)
